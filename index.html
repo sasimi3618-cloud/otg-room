@@ -681,7 +681,7 @@ button{font-family:var(--font)}
     var done = items.filter(function(p){ return p.done; }).length;
     var rows = items.length ? items.map(function(p){
       return '<button class="prep-row' + (p.done ? ' on' : '') + '" type="button" data-action="togglePrep" data-id="' + esc(p.id) + '">' +
-        '<span class="chk">' + CHECK_SVG + '</span>' +
+        '<span class="chk' + (p.done ? ' on' : '') + '">' + CHECK_SVG + '</span>' +
         '<span class="prep-label">' + esc(p.name) + (p.owner ? ' · ' + esc(p.owner) : '') + '</span>' +
       '</button>';
     }).join('') : '<div class="card-empty">아직 준비물이 없어요. 준비물 탭에서 추가해 보세요.</div>';
